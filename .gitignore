@@ -1,0 +1,42 @@
+# ── 依赖 / 运行 ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── 虚拟环境 ──
+.venv/
+venv/
+env/
+
+# ── 本地配置 ──
+.env
+*.local
+
+# ── 日志 ──
+*.log
+
+# ── PID 文件 ──
+.pid
+.*.pid
+
+# ── 操作系统 ──
+.DS_Store
+Thumbs.db
+
+# ── 大文件（不要提交） ──
+*.msix
+*.msixbundle
+*.exe
+CodexApp/
+installer/Codex.msix
+installer/codex-launcher.exe
+
+# ── IDE ──
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sln.docstates
